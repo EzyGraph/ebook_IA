@@ -1,0 +1,7 @@
+Crie uma imagem de um braço mecânico.
+{REGRAS}
+> A imagem deve ser ultrarrealista.
+> O braço deve ser como um braço de robô humanoide, ou um ciborgue.
+> O braço deve conter alguns fios e cabos à mostra.
+> Deve ter um aspecto geral de metal polido.
+> O plano de fundo deve ser um espaço com aspecto de laboratório com pouca iluminação e desfocado.

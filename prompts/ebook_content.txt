@@ -1,0 +1,19 @@
+Crie um texto que será conteúdo para um e-book.
+Este e-book tem como assunto a Linguagem de Programação "C++".
+
+{REGRAS}
+ > Use uma linguagem acessível para o texto.
+ > O e-book é direcionado ao público iniciante que não possui nenhuma experiência prévia.
+ > Comece com uma Introdução que explique:
+	- O que é C++;
+	- Qual a origem da Linguagem C++;
+	- Por que é vantajoso aprender a linguagem C++?
+	- Descreva um ambiente e recursos acessíveis para um iniciante praticar C++;
+ > Prossiga separando os textos em curtos capítulos com os conceitos mais simples, por exemplo: 
+	- output de dados;
+	- tipos de dados;
+	- variáveis;
+	- input de dados;
+	- loops
+	- funções
+ > Cada capítulo deve conter, pelo menos, um trecho de código como exemplo.
